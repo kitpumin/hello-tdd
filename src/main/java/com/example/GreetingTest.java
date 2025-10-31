@@ -1,4 +1,6 @@
-package com.example;
-
-public class GreetingTest {
+@Test
+void testHelloNull() {
+    Greeting greeting = new Greeting();
+    String result = greeting.sayHello(null);
+    assertEquals("Hello, Friend", result);
 }
